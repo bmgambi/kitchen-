@@ -1,0 +1,6 @@
+{
+  "name": "StockLedger Kitchen",
+  "description": "Kitchen ledger for restaurant ingredients, menu items, recipes, and printable prep sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
